@@ -1,4 +1,4 @@
-# 人生导师 —— 吕子乔（吕小布）
+# 人生导师吕子乔
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Version](https://img.shields.io/badge/version-1.0.0-blue)
