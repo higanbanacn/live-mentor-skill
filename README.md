@@ -45,10 +45,10 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/YOUR_USERNAME/live-mentor.git
+git clone https://github.com/YOUR_USERNAME/live-mentor-skill.git
 
 # 拷贝 skill 文件到你的项目的 .claude/skills/ 目录
-cp live-mentor/skills/人生导师.md /your-project/.claude/skills/
+cp live-mentor-skill/skills/人生导师.md /your-project/.claude/skills/
 ```
 
 ### 方法二：全局安装
@@ -62,8 +62,8 @@ cp skills/人生导师.md ~/.claude/skills/
 
 ```bash
 # 克隆后创建符号链接
-git clone https://github.com/YOUR_USERNAME/live-mentor.git
-ln -s "$(pwd)/live-mentor/skills/人生导师.md" ~/.claude/skills/人生导师.md
+git clone https://github.com/YOUR_USERNAME/live-mentor-skill.git
+ln -s "$(pwd)/live-mentor-skill/skills/人生导师.md" ~/.claude/skills/人生导师.md
 ```
 
 > **注意**：安装后需要**重启 Claude Code 会话**，skill 才会被加载。
