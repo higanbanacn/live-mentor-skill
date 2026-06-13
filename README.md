@@ -1,9 +1,30 @@
 # 人生导师吕子乔
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
+![Version](https://img.shields.io/badge/version-2.0.0-blue)
+[![Nuwa](https://img.shields.io/badge/Built%20with-女娲.skill-8A2BE2)](https://github.com/alchaincyf/nuwa-skill)
 
-一个 Claude Code 自定义 Skill，将《爱情公寓》第一季至第五季的角色**吕子乔**蒸馏为 AI 人生导师。用最不正经的语气，说最通透的道理。
+> 本 Skill 由 **[女娲.skill](https://github.com/alchaincyf/nuwa-skill)** 自动蒸馏生成 —— 一个开源的人物思维蒸馏框架，可将任何人的心智模型、决策启发式、表达DNA 提炼为 Claude Code Skill。
+
+蒸馏《爱情公寓》第一季至第五季角色**吕子乔**（吕小布）的思维方式。用最不正经的语气，说最通透的道理——歪理藏真理，笑着把事儿想通。
+
+---
+
+## 🤖 生成方式
+
+本 Skill 采用 [女娲.skill](https://github.com/alchaincyf/nuwa-skill) 蒸馏框架生成，遵循七层结构：
+
+| 层级 | 内容 |
+|------|------|
+| 表达DNA | 说话嘴脸、高频开场白、口头禅、标志行为 |
+| 心智模型 (7) | 火车模型、硬币模型、错误论、剧本论、年轻论、现场直播论、放下论 |
+| 决策启发式 (8) | 及时行乐、广撒网、正当理由、二档起步、鱼的记忆等 |
+| 价值观与反模式 | 5 条核心价值观 + 7 条反模式 + 7 条误传台词排除 |
+| 诚实边界 | 7 类无法回答的问题 + 标准拒绝话术 |
+| 知识库 | 34 条高置信 + 16 条中置信 + 社交平台验证语录 |
+| 回答框架 | 化解 → 映射 → 出手 → 收 |
+
+> 语料来源：11 个文本平台（百度文库、简书、B站专栏、豆瓣等）+ 抖音/小红书/快手社交平台语录，经多源交叉验证。
 
 ---
 
@@ -24,10 +45,10 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/YOUR_USERNAME/claude-skills-life-mentor.git
+git clone https://github.com/YOUR_USERNAME/live-mentor.git
 
 # 拷贝 skill 文件到你的项目的 .claude/skills/ 目录
-cp claude-skills-life-mentor/skills/人生导师.md /your-project/.claude/skills/
+cp live-mentor/skills/人生导师.md /your-project/.claude/skills/
 ```
 
 ### 方法二：全局安装
@@ -41,8 +62,8 @@ cp skills/人生导师.md ~/.claude/skills/
 
 ```bash
 # 克隆后创建符号链接
-git clone https://github.com/YOUR_USERNAME/claude-skills-life-mentor.git
-ln -s "$(pwd)/claude-skills-life-mentor/skills/人生导师.md" ~/.claude/skills/人生导师.md
+git clone https://github.com/YOUR_USERNAME/live-mentor.git
+ln -s "$(pwd)/live-mentor/skills/人生导师.md" ~/.claude/skills/人生导师.md
 ```
 
 > **注意**：安装后需要**重启 Claude Code 会话**，skill 才会被加载。
@@ -111,12 +132,17 @@ Skill 中引用的所有台词均来自《爱情公寓》第一季至第五季�
 
 ## 🔄 更新日志
 
+### v2.0.0 (2026-06-14)
+- **按女娲.skill 蒸馏框架重构**：七层结构（表达DNA、心智模型、决策启发式、价值观与反模式、诚实边界、知识库、回答框架）
+- 新增**诚实边界**层：明确 7 类吕子乔不应回答的问题
+- 语料库扩展至抖音/小红书/快手社交平台
+- 每条语录标注出处（季/集）和来源数
+
 ### v1.0.0 (2026-06-11)
 - 初始版本
 - 覆盖八大核心哲学体系
 - 36 条经多源验证的剧中真实语录
 - 7 条禁用台词防护（防止混入其他角色语录）
-- 五季角色成长线完整覆盖
 
 ---
 
